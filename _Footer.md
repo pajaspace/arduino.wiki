@@ -1,1 +1,1 @@
-Anemometr project - testing version 1.0
+Anemometr project - testing version 2.0 - project in development phase
