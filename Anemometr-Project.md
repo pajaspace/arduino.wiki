@@ -11,6 +11,11 @@
 * PC
 
   <br>
-  DIY Anemometer - something like this 
+  * DIY Anemometer - something like this 
 
-   ![Something like this](http://www.pavlusa.com/obrazky/uprav.jpg)                       
+   ![Something like this](http://www.pavlusa.com/obrazky/uprav.jpg)      
+
+ <br>
+* Arduino - ![](http://www.pavlusa.com/obrazky/arduinouno.png)
+
+                 
