@@ -1,6 +1,6 @@
 ###  Hello , this page is about creating project Anemometer
 
-Reason * - for fun :-) <br><br>
+Reason * - for fun :-) 
        * - If you like make some stuff from Arduino monitoring brange  -> this is the project.
 
 
