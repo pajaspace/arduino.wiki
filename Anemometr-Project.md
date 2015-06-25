@@ -10,4 +10,7 @@
 * Arduino
 * PC
 
-                          
+  <br>
+  DIY Anemometer - something like this 
+
+   ![Something like this](http://www.pavlusa.com/obrazky/uprav.jpg)                       
