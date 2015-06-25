@@ -12,3 +12,5 @@ Mesarunig the wind strenght , and data are sored in the separate file.<br>
 Is possible to make a photo from measuring. <br>
 
 ![anemoter in action](http://www.pavlusa.com/obrazky/anem.png)
+
+The actual version is in reposistory Arduino , version v 2.0
