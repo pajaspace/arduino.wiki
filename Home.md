@@ -3,7 +3,7 @@ Welcome to the arduino wiki!
 
 Here I will be have a shor decription about my projects.
 <br>
-1. Project Anemometr
+1. [Project Page](https://github.com/pajaspace/arduino/wiki/Anemometr-Project)
 <br>
 <br>
 What is anemometr - this is the tool for measuring the fast/direction of wind.<br>
