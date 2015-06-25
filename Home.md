@@ -10,3 +10,5 @@ What is anemometr - this is the tool for measuring the fast/direction of wind.<b
 It was interesting me a lot , that I did some small device.<br>
 Mesarunig the wind strenght , and data are sored in the separate file.<br>
 Is possible to make a photo from measuring. <br>
+
+![anemoter in action](http://www.pavlusa.com/obrazky/anem.png)
