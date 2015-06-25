@@ -1,1 +1,1 @@
-test
+Anemometr project - testing version 1.0
