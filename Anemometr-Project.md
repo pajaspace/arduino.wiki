@@ -18,4 +18,4 @@
  <br>
 * Arduino - ![](http://www.pavlusa.com/obrazky/arduinouno.png)
 
-                 
+             ![](http://www.pavlusa.com/obrazky/uprav.jpg)    
