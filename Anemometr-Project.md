@@ -16,6 +16,6 @@
    ![Something like this](http://www.pavlusa.com/obrazky/uprav.jpg)      
 
  <br>
-* Arduino - ![](http://www.pavlusa.com/obrazky/arduinouno.png)
+* Arduino - ![](http://www.pavlusa.com/obrazky/arduino.jpg)
 
-           - ![arduino in action](http://www.pavlusa.com/obrazky/arduino.jpg)
+           
